@@ -278,3 +278,35 @@ html.psg-file-entry main{animation:psgFileEnter .32s ease-out both}
   .clients-page .client-brand .client-brand-logo {transition:none}
   .clients-page .client-brand:hover .client-brand-logo {transform:none}
 }
+
+
+/* PSG 2026-11-30 — ajustes institucionais Clientes e FAQ; preserva estilos e navegação anteriores. */
+.clients-summary-inner{grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,5vw,80px)}
+.clients-stat-cases{align-items:baseline;gap:14px;min-width:max-content}
+.clients-stat-cases strong{font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,3.7vw,54px);white-space:nowrap;font-weight:600;letter-spacing:-.055em}
+.clients-stat-cases span{font:500 11px/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.clients-page .client-brand-wordmark{font-size:clamp(24px,2vw,32px);color:#ecf6fa;letter-spacing:.03em}
+.clients-page .client-brand[data-approval="logo-original-pendente"]{flex-direction:column;gap:8px}
+.clients-page .client-brand-subline{font-size:11px;line-height:1.35;color:#c6dce4;letter-spacing:.005em}
+.clients-page .client-brand-logo[hidden],.clients-page .client-brand-name[hidden]{display:none!important}
+.clients-page .clients-insurers-section{background:#f0f4f5}
+.clients-page .clients-insurers-grid .client-brand{background:#e9eef0}
+.clients-page .clients-insurers-grid .client-brand:hover{background:#fff}
+.psg-faq-section{background:#f0f4f5;color:#071116}
+.psg-faq-head{max-width:960px;margin:0 0 55px}
+.psg-faq-head h2{font-size:clamp(42px,5.6vw,78px);line-height:1.03;letter-spacing:-.06em;margin:20px 0 18px}
+.psg-faq-head p{font-size:clamp(16px,1.6vw,21px);line-height:1.6;color:#52636b;max-width:780px;margin:0}
+.psg-faq-list{border-top:1px solid #beced4}
+.psg-faq-item{border-bottom:1px solid #beced4}
+.psg-faq-item summary{cursor:pointer;display:grid;grid-template-columns:48px 1fr 22px;gap:clamp(15px,3vw,40px);align-items:center;padding:28px 0;list-style:none}
+.psg-faq-item summary::-webkit-details-marker{display:none}
+.psg-faq-item summary:focus-visible{outline:2px solid #0878ad;outline-offset:5px}
+.psg-faq-item .faq-index{font:600 12px "IBM Plex Mono",monospace;color:#0878ad}
+.psg-faq-item .faq-question{font-size:clamp(18px,2vw,26px);font-weight:600;letter-spacing:-.025em;line-height:1.25}
+.psg-faq-item .faq-plus{font-size:27px;color:#0878ad;font-weight:400;transition:transform .25s}
+.psg-faq-item[open] .faq-plus{transform:rotate(45deg)}
+.psg-faq-answer{padding:0 45px 28px 88px;max-width:1000px}
+.psg-faq-answer p{font-size:clamp(16px,1.5vw,19px);line-height:1.65;color:#536872;margin:0}
+@media(max-width:900px){.clients-summary-inner{grid-template-columns:1fr 1fr}.clients-summary p{grid-column:auto}.clients-stat-cases{justify-content:flex-start}}
+@media(max-width:680px){.clients-summary-inner{grid-template-columns:1fr;gap:18px}.clients-stat-cases{min-width:0;align-items:flex-start;flex-direction:column;gap:3px}.clients-stat-cases strong{font-size:clamp(29px,8vw,42px)}.clients-stat-cases span{font-size:10px}.psg-faq-item summary{grid-template-columns:25px 1fr 18px;gap:10px;padding:22px 0}.psg-faq-answer{padding:0 10px 23px 35px}.psg-faq-head{margin-bottom:32px}}
+@media(prefers-reduced-motion:reduce){.psg-faq-item .faq-plus{transition:none}}

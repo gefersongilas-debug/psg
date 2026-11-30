@@ -1,0 +1,23 @@
+# PSG Perícia em Engenharia
+
+> Empresa brasileira de perícias em engenharia, assistência técnica judicial e arbitral, investigação de sinistros e falhas mecânicas, inspeções e pareceres técnicos.
+
+## Visão geral
+- Site oficial: https://www.psg.eng.br/
+- Equipe e método de trabalho: https://www.psg.eng.br/a-psg/
+- Atuação e soluções: https://www.psg.eng.br/solucoes/
+- Clientes e experiência: https://www.psg.eng.br/clientes/
+
+## Áreas de atuação
+- Assistência técnica judicial e arbitral
+- Análise de falhas em máquinas, equipamentos, materiais e processos
+- Perícias e pareceres técnicos
+- Sinistros e inspeções
+- Controvérsias técnicas e análise de orçamentos
+- Avaliação de ativos
+
+## Contato
+- E-mail: contato@psg.eng.br
+- WhatsApp: +55 11 93720-0369
+
+Estas informações não substituem laudos técnicos ou aconselhamento jurídico específico.

@@ -25,6 +25,14 @@
   }
 
   function initializeInteractions() {
+    // Preview link only for client approval; the insurers are not listed publicly until validated.
+    const insurerTemplate = document.getElementById('psg-insurers-template');
+    if (insurerTemplate && new URLSearchParams(location.search).get('preview-seguradoras') === '1') {
+      insurerTemplate.before(insurerTemplate.content.cloneNode(true));
+      document.querySelector('meta[name="robots"]')?.remove();
+      const noindex = document.createElement('meta');
+      noindex.name='robots'; noindex.content='noindex,nofollow';document.head.appendChild(noindex);
+    }
     const header = document.querySelector('.topbar');
     const menu = document.querySelector('.menu');
     const links = document.querySelector('.navlinks');
@@ -156,6 +164,11 @@
       document.title = doc.title;
       const description = doc.querySelector('meta[name="description"]')?.content;
       if (description) document.querySelector('meta[name="description"]')?.setAttribute('content',description);
+      // Keep SEO metadata and structured data synchronized on client-side navigation.
+      for (const selector of ['link[rel="canonical"]','meta[property^="og:"]','meta[name="twitter:card"]','meta[name="robots"]','script[data-psg-route-schema]']) {
+        document.head.querySelectorAll(selector).forEach(el => el.remove());
+        doc.head.querySelectorAll(selector).forEach(el => document.head.appendChild(el.cloneNode(true)));
+      }
       // PushState retains real, indexable URLs and native back/forward history.
       if (!opts.isHistory) {
         history.replaceState({...history.state,scrollY:scrollY},'');
@@ -180,7 +193,10 @@
   const current = routeFor(location.href);
   if (current) {
     const snapshot = '<!doctype html>' + document.documentElement.outerHTML;
-    cache.set(current.path,Promise.resolve({doc:new DOMParser().parseFromString(snapshot,'text/html'),base:location.href}));
+    // Preview-only content must never become a regular cached page in SPA navigation.
+    if (!new URLSearchParams(location.search).has('preview-seguradoras')) {
+      cache.set(current.path,Promise.resolve({doc:new DOMParser().parseFromString(snapshot,'text/html'),base:location.href}));
+    }
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     // Idle-fetch only the two tiny HTML documents, not full image galleries.
     const warmPages = () => ['/','/a-psg/','/solucoes/','/clientes/'].filter(x=>x!==current.path).forEach(x => getPage(x).catch(()=>{}));
