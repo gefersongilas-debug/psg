@@ -33,6 +33,16 @@
       "permanent": true
     },
     {
+      "source": "/privacidade.html",
+      "destination": "/privacidade/",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade/index.html",
+      "destination": "/privacidade/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true

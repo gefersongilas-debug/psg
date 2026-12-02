@@ -310,3 +310,51 @@ html.psg-file-entry main{animation:psgFileEnter .32s ease-out both}
 @media(max-width:900px){.clients-summary-inner{grid-template-columns:1fr 1fr}.clients-summary p{grid-column:auto}.clients-stat-cases{justify-content:flex-start}}
 @media(max-width:680px){.clients-summary-inner{grid-template-columns:1fr;gap:18px}.clients-stat-cases{min-width:0;align-items:flex-start;flex-direction:column;gap:3px}.clients-stat-cases strong{font-size:clamp(29px,8vw,42px)}.clients-stat-cases span{font-size:10px}.psg-faq-item summary{grid-template-columns:25px 1fr 18px;gap:10px;padding:22px 0}.psg-faq-answer{padding:0 10px 23px 35px}.psg-faq-head{margin-bottom:32px}}
 @media(prefers-reduced-motion:reduce){.psg-faq-item .faq-plus{transition:none}}
+
+
+/* PSG - Política de Privacidade: identidade visual original, leitura confortável e acesso pelo rodapé. */
+.footer-row{justify-content:space-between;gap:28px;flex-wrap:wrap}
+.footer-legal{margin-left:auto;display:flex;align-items:center}
+.footer-legal a{font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.09em;color:#c2d0d6;border-bottom:1px solid #547182;padding:8px 0;transition:color .25s,border-color .25s}
+.footer-legal a:hover,.footer-legal a:focus-visible{color:#fff;border-color:var(--blue2)}
+.privacy-page .privacy-hero{background:radial-gradient(ellipse at 82% 20%,#13425b 0%,#102a39 28%,#071116 72%);min-height:clamp(540px,79svh,770px)}
+.privacy-page .privacy-hero:after{background:linear-gradient(0deg,#071116a6 0%,transparent 66%);pointer-events:none}
+.privacy-page .privacy-hero .inner-hero-content{padding-top:170px;padding-bottom:85px}
+.privacy-page .privacy-hero h1{max-width:1100px;margin:35px 0 26px;font-size:clamp(60px,7.3vw,112px)}
+.privacy-page .privacy-hero p{max-width:750px}
+.privacy-orb{position:absolute;right:-8%;top:9%;width:min(57vw,750px);aspect-ratio:1;border:1px solid #73b5d329;border-radius:50%;box-shadow:0 0 0 55px #58a4c006,0 0 0 110px #58a4c008,0 0 0 165px #58a4c004;pointer-events:none;opacity:.9}
+.privacy-hero-details{display:flex;gap:35px;flex-wrap:wrap;margin-top:58px;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.14em;color:#bed3de;text-transform:uppercase}
+.privacy-introduction{border-bottom:1px solid #cbd6dc;padding-block:75px}
+.privacy-intro-grid{display:grid;grid-template-columns:1fr 2fr;gap:50px;align-items:start}
+.privacy-intro-grid p{font-size:clamp(24px,2.55vw,37px);line-height:1.33;letter-spacing:-.034em;max-width:950px;margin:0}
+.privacy-document{padding-top:100px;padding-bottom:130px}
+.privacy-layout{display:grid;grid-template-columns:minmax(190px,300px) minmax(0,1fr);gap:clamp(45px,7vw,125px);align-items:start}
+.privacy-index{position:sticky;top:108px;padding:25px 0;border-top:1px solid #bfd0d8}
+.privacy-index-title{font:600 11px "IBM Plex Mono",monospace;letter-spacing:.13em;text-transform:uppercase;color:#24506a;margin-bottom:26px}
+.privacy-index nav{display:flex;flex-direction:column;gap:0}
+.privacy-index a{display:grid;grid-template-columns:28px 1fr;gap:7px;align-items:start;padding:10px 0;border-bottom:1px solid #d9e1e5;font-size:13px;line-height:1.35;color:#48616e;transition:color .2s}
+.privacy-index a span{color:var(--blue);font:500 10px "IBM Plex Mono",monospace}
+.privacy-index a:hover,.privacy-index a:focus-visible{color:#0878ad}
+.privacy-body{max-width:930px}
+.privacy-block{scroll-margin-top:120px;padding:0 0 66px;margin-bottom:66px;border-bottom:1px solid #cfdae0}
+.privacy-block:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
+.privacy-block-label{color:#0b7caf;font:600 10px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;margin-bottom:24px}
+.privacy-block h2{font-size:clamp(30px,3.3vw,47px);letter-spacing:-.05em;line-height:1.15;margin:0 0 26px;text-transform:none}
+.privacy-copy{font-size:17px;line-height:1.85;color:#3d535f;overflow-wrap:anywhere}
+.privacy-copy p{margin:0 0 19px}
+.privacy-copy ul{margin:10px 0 24px;padding-left:1.25em}
+.privacy-copy li{padding-left:4px;margin-bottom:11px}
+.privacy-copy strong{color:#112732;font-weight:600}
+.privacy-copy a{color:#066b9c;text-decoration:underline;text-underline-offset:4px}
+.privacy-copy a:hover,.privacy-copy a:focus-visible{color:#044c71}
+.privacy-contact{padding:110px 0;background:#0b2431;border-top:1px solid #ffffff1b}
+.privacy-contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:85px;align-items:center}
+.privacy-contact h2{font-size:clamp(45px,6vw,87px);line-height:1.04;letter-spacing:-.055em;margin:0}
+.privacy-contact h2 em{font-style:normal;color:var(--blue2)}
+.privacy-contact-grid>div:last-child{border-top:1px solid #ffffff3d;padding-top:25px}
+.privacy-contact p{font-size:18px;color:#c8d5dc;line-height:1.65;max-width:440px;margin:0 0 30px}
+.privacy-back{display:block;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#b9d2e0;margin-top:27px;width:max-content}
+.privacy-back:hover{color:#fff}
+@media(max-width:900px){.privacy-layout{grid-template-columns:1fr;gap:50px}.privacy-index{position:static;top:auto;max-width:100%}.privacy-index nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}.privacy-intro-grid{grid-template-columns:1fr;gap:22px}.privacy-contact-grid{grid-template-columns:1fr;gap:42px}}
+@media(max-width:560px){.footer-row{justify-content:flex-start}.footer-legal{margin-left:0}.privacy-page .privacy-hero{min-height:640px}.privacy-page .privacy-hero .inner-hero-content{padding-top:150px;padding-bottom:54px}.privacy-page .privacy-hero h1{font-size:clamp(45px,12.3vw,67px)}.privacy-page .privacy-hero p{font-size:17px}.privacy-hero-details{gap:12px;flex-direction:column;margin-top:36px}.privacy-orb{right:-34%;width:90vw;top:13%}.privacy-introduction{padding-block:58px}.privacy-intro-grid p{font-size:24px}.privacy-document{padding-top:66px;padding-bottom:85px}.privacy-index nav{grid-template-columns:1fr 1fr;column-gap:16px}.privacy-index a{font-size:12px}.privacy-block{padding-bottom:47px;margin-bottom:47px}.privacy-block h2{font-size:32px}.privacy-copy{font-size:16px;line-height:1.74}.privacy-contact{padding:80px 0}.privacy-contact h2{font-size:47px}.privacy-contact p{font-size:16px}.privacy-contact .button{font-size:10px;letter-spacing:.03em;padding:14px 17px;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){.footer-legal a,.privacy-index a{transition:none}}
